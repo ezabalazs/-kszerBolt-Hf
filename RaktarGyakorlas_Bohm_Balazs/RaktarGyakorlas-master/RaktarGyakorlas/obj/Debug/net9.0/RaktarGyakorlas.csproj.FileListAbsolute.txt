@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\bin\Debug\net9.0\RaktarGyakorlas.exe
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\bin\Debug\net9.0\RaktarGyakorlas.deps.json
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\bin\Debug\net9.0\RaktarGyakorlas.runtimeconfig.json
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\bin\Debug\net9.0\RaktarGyakorlas.dll
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\bin\Debug\net9.0\RaktarGyakorlas.pdb
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.AssemblyInfo.cs
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.dll
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\refint\RaktarGyakorlas.dll
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.pdb
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\RaktarGyakorlas.genruntimeconfig.cache
+C:\Users\user\Desktop\Ékszerbolt\RaktarGyakorlas-master\RaktarGyakorlas-master\RaktarGyakorlas\obj\Debug\net9.0\ref\RaktarGyakorlas.dll
